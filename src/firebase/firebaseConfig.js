@@ -13,7 +13,7 @@ const firebaseConfig = {
 
 export const ALLOWED_USERS = [
   { uid: '1JLp8N8Z5NW7Wj4Pf300EBYhVUZ2', email: 'ravi.pod2005@gmail.com', name: 'Ravi' },
-  { uid: '5J7H7IYvkhZ7Euj7LXPs1qcxqWW2', email: 'tejaswimuppala@gmail.com', name: 'square' },
+  { uid: '5J7H7IYvkhZ7Euj7LXPs1qcxqWW2', email: 'tejaswimuppala4@gmail.com', name: 'square' },
 ];
 
 const app = initializeApp(firebaseConfig);
